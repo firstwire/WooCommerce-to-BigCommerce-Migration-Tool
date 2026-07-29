@@ -2,10 +2,9 @@ We have created a free tool to convert WooCommerce data into BigCommerce-compati
 You can use this tool to convert your product, customer, and order data into files that are ready to import into BigCommerce.
 Once converted, you can simply upload the new data files to BigCommerce.
 
-Please see the detailed instructions at: 
+Please see the detailed instructions at: **https://firstwireapp.com/blog/woocommerce-to-bigcommerce-migration-free-tool/**
 
 See the code and guide below.
-
 
 **Step 1 — Install Python (one-time setup)**
 
